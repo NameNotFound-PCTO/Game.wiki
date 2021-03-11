@@ -9,7 +9,8 @@ We are the NameNotFound team and these are its components:
 [GitHub](https://github.com/MasiaMatteo03)  
 
 ***
-photo  
+<img src="https://avatars.githubusercontent.com/u/72200919?s=460&u=dc4b5f9e52761af031e177abeea09dfcc68b1209&v=4" witdh="250" height="250"/>  
+
 **Cora Nicolò (game designer/developer)**  
 [GitHub](https://github.com/Nick-Cora)    
 
