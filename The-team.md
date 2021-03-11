@@ -27,3 +27,4 @@ photo
 
 **Cavaglieri Nicolò (designer)**  
 [GitHub](https://github.com/NicoCavaa)  
+### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to home._
