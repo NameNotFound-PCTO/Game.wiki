@@ -49,3 +49,6 @@ To make the game we used [Pygame](https://www.pygame.org/news).
 To make the colorDetection we used [OpenCV](https://opencv.org/).  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png" height="250"/>
 
+# What we have learned
+
+During this period we have learned how to work better as a team, known new technologies and new skills.
