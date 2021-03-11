@@ -5,7 +5,7 @@ It is a rehabilitation exercise masked as a game in order to entertain the perso
 # The game
 Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart.  
 
-![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/melaFinal.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/bomba.png)  
+![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/images/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/images/melaFinal.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/images/bomba.png)  
 
 If the fruit hits the shopping cart the score increments by one else you lose a life point.  
 
