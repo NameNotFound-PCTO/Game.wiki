@@ -41,6 +41,10 @@ For the background music we used a no copyright [song](https://www.youtube.com/w
 # Phases of the development
 This is our's [diary](https://docs.google.com/spreadsheets/d/1IKrZzLCdeoGnLx94YwnKhaUu0OJg-5I0l6T1WXOWV70/edit?pli=1#gid=0).
 
+# What we have learned
+
+During this period we have learned how to work better as a team, known new technologies and new skills.
+
 # Used technologies
 The entire game was programmed in [Python](https://www.python.org/downloads/).  
 ![pythonLanguage](https://www.python.org/static/opengraph-icon-200x200.png)  
@@ -48,7 +52,3 @@ To make the game we used [Pygame](https://www.pygame.org/news).
 <img src="https://www.pygame.org/images/logo.png" witdh="250" height="250"/>  
 To make the colorDetection we used [OpenCV](https://opencv.org/).  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png" height="250"/>
-
-# What we have learned
-
-During this period we have learned how to work better as a team, known new technologies and new skills.
