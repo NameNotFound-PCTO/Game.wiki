@@ -1,0 +1,34 @@
+# The idea
+This game is mainly created for people with multiple sclerosis.  
+It is a rehabilitation exercise masked as a game in order to entertain the person by doing the exercise.
+
+# The game
+Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart.  
+
+![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/melaFinal.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/bomba.png)  
+
+If the fruit hits the shopping cart the score increments by one else you lose an life point.  
+
+![fungo1up](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/fungo1Up.png) ![stella](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/stella.png)  
+
+These are two bonus objects.  
+
+The green mushroom gives an life if their are less than 3 else increases the score by one.  
+
+The star, if you take it, increases the score by three.
+
+
+# Movement of the shopping cart
+
+To move the cart we used the colorDetection with OpenCV.  
+As you can see in the photo below, we decided to use a blue object and from its displacement derive the x coordinate (top-left corner) to be used to move it.  
+  
+![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/codice/color_dect_blue.jpeg)
+
+# The graphics
+All the objects in the game, backgrounds and buttons are pixelArt and have been hand-drawn with [Aseprite](https://www.aseprite.org).
+
+# The audios
+For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
+
+For the background music we used a no copyright [song](https://www.youtube.com/watch?v=GEo1zya7FyA)
