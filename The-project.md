@@ -16,6 +16,8 @@ These are two bonus objects.
 The green mushroom gives an life if their are less than 3 else increases the score by one.  
 
 The star, if you take it, increases the score by three.
+  
+The game finish when you do 30 points or when your life is zero.
 
 # Movement of the shopping cart
 
