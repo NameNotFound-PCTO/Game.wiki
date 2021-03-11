@@ -9,4 +9,4 @@ For a better game it is suggested to have a screen of at least 24 inches.
   
   
 
-### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to the home._
+### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to home._
