@@ -5,11 +5,11 @@ It is a rehabilitation exercise masked as a game in order to entertain the perso
 # The game
 Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart.  
 
-![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/images/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/images/melaFinal.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/images/bomba.png)  
+![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/images/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/images/mela.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/images/bomba.png)  
 
 If the fruit hits the shopping cart the score increments by one else you lose a life point.  
 
-![fungo1up](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/fungo1Up.png) ![stella](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/stella.png)  
+![fungo1up](https://github.com/NameNotFound-PCTO/Game/raw/main/images/fungo1Up.png) ![stella](https://github.com/NameNotFound-PCTO/Game/raw/main/images/stella.png)  
 
 These are two bonus objects.  
 
@@ -24,7 +24,7 @@ The game finish when you do 30 points or when your life is zero.
 To move the cart we used the colorDetection with OpenCV.  
 As you can see in the photo below, we decided to use a blue object and from its displacement derive the x coordinate (top-left corner) to be used to move it.  
   
-![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/codice/color_dect_blue.jpeg)
+![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/code/color_dect_blue.jpeg)
 
 # The graphics
 All the objects in the game, backgrounds and buttons are pixelArt and have been hand-drawn with [Aseprite](https://www.aseprite.org).  
