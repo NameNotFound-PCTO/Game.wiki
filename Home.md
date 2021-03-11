@@ -11,6 +11,7 @@ In this wiki you can find all the usefull information of our project and the ins
 - In the "pixel_art" directory you can find an example of all the png files that are in game.  
 
 ***
+***
 - _[The team](https://github.com/NameNotFound-PCTO/Game/wiki/The-team)_  
 - _FAQ_
 - How can I install the game?  
