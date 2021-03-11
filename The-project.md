@@ -7,7 +7,7 @@ Our game is called "Fruit hunter" and consists of picking fruit and avoid fallin
 
 ![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/melaFinal.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/bomba.png)  
 
-If the fruit hits the shopping cart the score increments by one else you lose an life point.  
+If the fruit hits the shopping cart the score increments by one else you lose a life point.  
 
 ![fungo1up](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/fungo1Up.png) ![stella](https://github.com/NameNotFound-PCTO/Game/raw/main/pixel_art/stella.png)  
 
