@@ -6,3 +6,7 @@ No, this game don't use internet. Only for download...
   
 !WARNING!  
 For a better game it is suggested to have a screen of at least 24 inches.
+  
+  
+
+### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to the home._
