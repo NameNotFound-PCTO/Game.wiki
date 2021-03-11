@@ -32,3 +32,8 @@ All the objects in the game, backgrounds and buttons are pixelArt and have been 
 For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
 
 For the background music we used a no copyright [song](https://www.youtube.com/watch?v=GEo1zya7FyA)
+
+# Used technologies
+The entire game was programmed in [Python](https://www.python.org/downloads/).  
+Per realizzare il gioco abbiamo utilizzato [Pygame](https://www.pygame.org/news).  
+Per realizzare il colorDetection abbiamo utilizzato [OpenCV](https://opencv.org/).
