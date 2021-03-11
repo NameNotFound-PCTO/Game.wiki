@@ -17,7 +17,6 @@ The green mushroom gives an life if their are less than 3 else increases the sco
 
 The star, if you take it, increases the score by three.
 
-
 # Movement of the shopping cart
 
 To move the cart we used the colorDetection with OpenCV.  
@@ -26,7 +25,13 @@ As you can see in the photo below, we decided to use a blue object and from its 
 ![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/codice/color_dect_blue.jpeg)
 
 # The graphics
-All the objects in the game, backgrounds and buttons are pixelArt and have been hand-drawn with [Aseprite](https://www.aseprite.org).
+All the objects in the game, backgrounds and buttons are pixelArt and have been hand-drawn with [Aseprite](https://www.aseprite.org).  
+
+<img src="https://github.com/NameNotFound-PCTO/Game/raw/main/images/esempioMenu.png" witdh="250" height="250"/>  
+<img src="https://github.com/NameNotFound-PCTO/Game/raw/main/images/esempioGame.png" witdh="250" height="250"/>  
+
+![legenda](https://github.com/NameNotFound-PCTO/Game/raw/main/images/legenda.png)
+
 
 # The audios
 For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
