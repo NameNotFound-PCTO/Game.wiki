@@ -54,3 +54,4 @@ To make the game we used [Pygame](https://www.pygame.org/news).
 <img src="https://www.pygame.org/images/logo.png" witdh="250" height="250"/>  
 To make the colorDetection we used [OpenCV](https://opencv.org/).  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png" height="250"/>
+### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to home._
