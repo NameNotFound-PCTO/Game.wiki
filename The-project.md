@@ -41,8 +41,8 @@ For the background music we used a no copyright [song](https://www.youtube.com/w
 # Used technologies
 The entire game was programmed in [Python](https://www.python.org/downloads/).  
 ![pythonLanguage](https://www.python.org/static/opengraph-icon-200x200.png)  
-Per realizzare il gioco abbiamo utilizzato [Pygame](https://www.pygame.org/news).  
+To make the game we used [Pygame](https://www.pygame.org/news).  
 <img src="https://www.pygame.org/images/logo.png" witdh="250" height="250"/>  
-Per realizzare il colorDetection abbiamo utilizzato [OpenCV](https://opencv.org/).  
+To make the colorDetection we used [OpenCV](https://opencv.org/).  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png" height="250"/>
 
