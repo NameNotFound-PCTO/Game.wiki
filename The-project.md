@@ -26,7 +26,7 @@ As you can see in the photo below, we decided to use a blue object and from its 
   
 ![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/code/color_dect_blue.jpeg)
 
-# The graphics
+# Graphics
 All the objects in the game, backgrounds and buttons are pixelArt and have been hand-drawn with [Aseprite](https://www.aseprite.org).  
 
 <img src="https://github.com/NameNotFound-PCTO/Game/raw/main/images/esempioMenu.png" witdh="250" height="250"/>  
@@ -35,7 +35,7 @@ All the objects in the game, backgrounds and buttons are pixelArt and have been 
 ![legenda](https://github.com/NameNotFound-PCTO/Game/raw/main/images/legenda.png)
 
 
-# The audios
+# Audios
 For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
 
 For the background music we used a no copyright [song](https://www.youtube.com/watch?v=GEo1zya7FyA).
