@@ -14,7 +14,4 @@ In this wiki you can find all the usefull information of our project and the ins
 ***
 - _[The team](https://github.com/NameNotFound-PCTO/Game/wiki/The-team)_  
 - _[The project](https://github.com/NameNotFound-PCTO/Game/wiki/The-project)_
-- _FAQ_
-- How can I install the game?  
-This is the [Windows guide](https://github.com/NameNotFound-PCTO/Game/wiki/Installation-guide-(Windows)).
-This is the Linux guide.
+- _[FAQ](https://github.com/NameNotFound-PCTO/Game/wiki/FAQ)_
