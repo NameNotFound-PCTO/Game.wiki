@@ -38,6 +38,9 @@ For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/fr
 
 For the background music we used a no copyright [song](https://www.youtube.com/watch?v=GEo1zya7FyA).
 
+# Phases of the development
+This is our's [diary](https://docs.google.com/spreadsheets/d/1IKrZzLCdeoGnLx94YwnKhaUu0OJg-5I0l6T1WXOWV70/edit?pli=1#gid=0).
+
 # Used technologies
 The entire game was programmed in [Python](https://www.python.org/downloads/).  
 ![pythonLanguage](https://www.python.org/static/opengraph-icon-200x200.png)  
