@@ -5,5 +5,5 @@
   4. Write: `pip install opencv-python` and press _**ENTER**_
   5. Click [here](https://github.com/NameNotFound-PCTO/Game/raw/main/code/fruitHunter.zip) to download the game
   6. Extract files from the zipped directory
-  7. Finally double click the file `fruitHunter.py` and enjoy the game!
+  7. Finally double click the file `fruitHunter.py`, set your color with the trackbars and enjoy the game!
 ### _[Click here](https://github.com/NameNotFound-PCTO/Game/wiki) to return to home._
