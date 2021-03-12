@@ -6,7 +6,7 @@ In this wiki you can find all the useful information about our project and the i
 ***
 
 ## _Repository structure_
-- In the README.md there is an general description of our project.
+- In the README.md there is a general description of our project.
 - In the "code" directory you can find the color detection with a photo, another zipped directory with the game and all the images and musics.  
 - In the "images" directory you can find an example of all the png files that are in game.  
 
