@@ -3,7 +3,7 @@ This game is mainly created for people with multiple sclerosis.
 It is a rehabilitation exercise masked as a game in order to entertain the person by doing the exercise.
 
 # The game
-Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart without letting object fall.  
+Our game is called "Fruit hunter" and consists of picking fruit with a shopping cart without letting object fall.  
 
 ![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/images/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/images/mela.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/images/bomba.png)  
 
