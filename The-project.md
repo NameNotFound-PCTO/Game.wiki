@@ -3,7 +3,7 @@ This game is mainly created for people with multiple sclerosis.
 It is a rehabilitation exercise masked as a game in order to entertain the person by doing the exercise.
 
 # The game
-Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart.  
+Our game is called "Fruit hunter" and consists of picking fruit and avoid falling objects with a shopping cart without letting object fall.  
 
 ![cart](https://github.com/NameNotFound-PCTO/Game/raw/main/images/carrelloRight.png) ![mela](https://github.com/NameNotFound-PCTO/Game/raw/main/images/mela.png) ![bomba](https://github.com/NameNotFound-PCTO/Game/raw/main/images/bomba.png)  
 
@@ -13,16 +13,16 @@ If the fruit hits the shopping cart the score increments by one else you lose a 
 
 These are two bonus objects.  
 
-The green mushroom gives an life if their are less than 3 else increases the score by one.  
+The green mushroom gives a life if their are fewer than 3, otherwise increases the score by one.  
 
-The star, if you take it, increases the score by three.
+If you take the star, it increases the score by three.
   
-The game finish when you do 30 points or when your life is zero.
+The game finishes when you get 30 points or when your life is zero.
 
 # Movement of the shopping cart
 
 To move the cart we used the colorDetection with OpenCV.  
-As you can see in the photo below, we decided to use a blue object and from its displacement derive the x coordinate (top-left corner) to be used to move it.  
+As you can see in the photo below, we decided to use a blue object and the x coordinate (top-left corner) to be used to move it derives from its displacement.  
   
 ![colorDetection](https://github.com/NameNotFound-PCTO/Game/blob/main/code/color_dect_blue.jpeg)
 
@@ -36,7 +36,7 @@ All the objects in the game, backgrounds and buttons are pixelArt and have been 
 
 
 # Audios
-For the video game's copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
+For the video game copyright-free sounds we used [Mixkit](https://mixkit.co/free-sound-effects/).  
 
 For the background music we used a no copyright [song](https://www.youtube.com/watch?v=GEo1zya7FyA).
 
