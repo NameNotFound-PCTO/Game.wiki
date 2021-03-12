@@ -1,7 +1,7 @@
 ![team_logo](https://github.com/NameNotFound-PCTO/Game/blob/main/team_logo.jpg)  
 # _Welcome to the NameNotFound's wiki!_ 
 
-In this wiki you can find all the usefull information of our project and the installation for use this game.
+In this wiki you can find all the useful information about our project and the installation to use this game.
 
 ***
 
